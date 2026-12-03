@@ -13,11 +13,11 @@ Kodutööd ja programmeerimisharjutused. Lahendused sisaldavad käivitamisjuhise
 | Git | [Git-harjutused](Git-harjutused/README.md) | Harud, tegelik ühendamiskonflikt ja lahendus, käsujuhend |
 | Tööleht 2: MVC | [Movies](Tooleht2/Movies/README.md) | Filmid, SQLite, CRUD, otsing, valideerimine |
 | Tööleht 2: Web API | [TodoApi](Tooleht2/TodoApi/README.md) | Kontrolleripõhine CRUD API, DTO ja Postmani kogu |
+| 05.12 Windows Forms | [Picture Viewer, Math Quiz ja Matching Game](05-12-WinForms/README.md) | Kolm C# Windows Forms harjutust |
 
 ## Käivitamine
 
-Kõik projektid kasutavad .NET 10 SDK-d, kooskõlas õpetaja töölehe praeguste Microsofti juhenditega. Ka varasem arvamismäng on ühtlustatud .NET 10 peale.
-Ava Visual Studios `ProgrammeerimiseAlused.sln` või kasuta terminali:
+Kõik senised projektid kasutavad .NET 10 SDK-d. Ava Visual Studios ProgrammeerimiseAlused.sln või kasuta terminali:
 
 ```sh
 dotnet build ProgrammeerimiseAlused.sln
@@ -34,7 +34,9 @@ dotnet run --project Tooleht2/TodoApi --launch-profile http
 
 - Filmid: http://localhost:5101/Movies
 - API: http://localhost:5102/api/todoitems
-- Postmani importfail: `Tooleht2/TodoApi/TodoApi.postman_collection.json`
+- Postmani importfail: Tooleht2/TodoApi/TodoApi.postman_collection.json
+
+Windows Forms harjutused asuvad kaustas 05-12-WinForms. Need on eraldi Windowsi projektid ja avatakse igaüks oma csproj-faili kaudu. Käivitamiseks on vaja Windowsi ja .NET 10 Windows Desktop tuge.
 
 ## Kontrollimine
 
@@ -53,4 +55,3 @@ See loob ajutise andmebaasi ja käivitab projektid portidel 15101 ning 15102. Ig
 - [Profiilihoidla Lauritiismaa](https://github.com/Lauritiismaa/Lauritiismaa) on loodud ja README avaldatud.
 - Eraldi avalikud hoidlad koos koodi ja käivitamisjuhistega: [TereMaailm](https://github.com/Lauritiismaa/TereMaailm), [Movies](https://github.com/Lauritiismaa/Movies) ja [TodoApi](https://github.com/Lauritiismaa/TodoApi).
 - TereMaailma ajaloos on eraldi commitid „Esimene commit” ja „Lisatud nime küsimine”.
-
