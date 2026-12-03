@@ -34,7 +34,12 @@ public sealed class PictureViewerForm : Form
         var closeButton = new Button { Text = "Close", AutoSize = true };
 
         showButton.Click += ShowPicture;
-        clearButton.Click += (_, _) => pictureBox.Image = null;
+        clearButton.Click += (_, _) =>
+        {
+            var oldImage = pictureBox.Image;
+            pictureBox.Image = null;
+            oldImage?.Dispose();
+        };
         backgroundButton.Click += (_, _) =>
         {
             using var dialog = new ColorDialog { Color = pictureBox.BackColor };
