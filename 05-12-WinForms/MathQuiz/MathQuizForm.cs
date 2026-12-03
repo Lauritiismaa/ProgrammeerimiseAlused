@@ -92,7 +92,6 @@ public sealed class MathQuizForm : Form
         secondsRemaining = 30;
         timeLabel.Text = secondsRemaining.ToString();
         statusLabel.Text = "Lahenda neli tehet enne aja lõppu!";
-        var rightLabels = Controls.Find("rightLabel0", true);
         for (var i = 0; i < 4; i++)
         {
             var a = random.Next(1, 11);
