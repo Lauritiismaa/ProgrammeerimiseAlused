@@ -1,0 +1,5 @@
+@page "{id:int}"
+@model DeleteModel
+@{ViewData["Title"]="Kustuta ülesanne";}
+<h1>Kustuta ülesanne</h1><p>Kas soovid kustutada ülesande <strong>@Model.Item!.Title</strong>?</p>
+<form method="post"><input type="hidden" asp-for="Item.Id"><button class="btn btn-danger">Kustuta</button> <a asp-page="Index" class="btn btn-secondary">Tühista</a></form>
