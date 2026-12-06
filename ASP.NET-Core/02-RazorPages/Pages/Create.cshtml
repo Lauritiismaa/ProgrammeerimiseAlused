@@ -1,0 +1,8 @@
+@page
+@model CreateModel
+@{ViewData["Title"]="Lisa ülesanne";}
+<h1>Lisa ülesanne</h1><form method="post"><div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<div class="mb-3"><label asp-for="Task.Title" class="form-label">Pealkiri</label><input asp-for="Task.Title" class="form-control"><span asp-validation-for="Task.Title" class="text-danger"></span></div>
+<div class="mb-3"><label asp-for="Task.Description" class="form-label">Kirjeldus</label><textarea asp-for="Task.Description" class="form-control"></textarea></div>
+<div class="mb-3"><label asp-for="Task.DueDate" class="form-label">Tähtaeg</label><input asp-for="Task.DueDate" type="date" class="form-control"></div>
+<button class="btn btn-primary">Salvesta</button> <a asp-page="Index" class="btn btn-secondary">Tagasi</a></form>
