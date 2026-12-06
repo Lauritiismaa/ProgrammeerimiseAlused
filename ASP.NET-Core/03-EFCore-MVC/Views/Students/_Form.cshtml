@@ -1,0 +1,7 @@
+@model Student
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<div class="mb-3"><label asp-for="FirstName" class="form-label">Eesnimi</label><input asp-for="FirstName" class="form-control"><span asp-validation-for="FirstName" class="text-danger"></span></div>
+<div class="mb-3"><label asp-for="LastName" class="form-label">Perekonnanimi</label><input asp-for="LastName" class="form-control"><span asp-validation-for="LastName" class="text-danger"></span></div>
+<div class="mb-3"><label asp-for="Email" class="form-label">E-post</label><input asp-for="Email" class="form-control"><span asp-validation-for="Email" class="text-danger"></span></div>
+<div class="mb-3"><label asp-for="EnrollmentDate" class="form-label">Õpingute algus</label><input asp-for="EnrollmentDate" type="date" class="form-control"></div>
+<div class="mb-3"><label asp-for="DepartmentId" class="form-label">Osakond</label><select asp-for="DepartmentId" asp-items="ViewBag.DepartmentId" class="form-select"><option value="">Vali osakond</option></select></div>
