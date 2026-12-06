@@ -1,0 +1,3 @@
+@model Movie
+@{ViewData["Title"]="Filmi detailid";}
+<h1>@Model.Title</h1><p>Žanr: @Model.Genre</p><p>Ilmumiskuupäev: @Model.ReleaseDate.ToString("dd.MM.yyyy")</p><p>Hind: @Model.Price €</p><a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Muuda</a> <a asp-action="Index" class="btn btn-secondary">Tagasi</a>
