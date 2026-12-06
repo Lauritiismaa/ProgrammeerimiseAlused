@@ -5,7 +5,7 @@ using UniversityMvc.Data;
 using UniversityMvc.Models;
 namespace UniversityMvc.Controllers;
 public class StudentsController(UniversityContext db):Controller{
- public async Task<IActionResult> Index(string? search){var q=db.Students.Include(s=>s.Department).AsNoTracking();if(!string.IsNullOrWhiteSpace(search))q=q.Where(s=>s.FirstName.Contains(search)||s.LastName.Contains(search));ViewData["Search"]=search;return View(await q.OrderBy(s=>s.LastName).ToListAsync());}
+ public async Task<IActionResult> Index(string? search){IQueryable<Student> q=db.Students.Include(s=>s.Department).AsNoTracking();if(!string.IsNullOrWhiteSpace(search))q=q.Where(s=>s.FirstName.Contains(search)||s.LastName.Contains(search));ViewData["Search"]=search;return View(await q.OrderBy(s=>s.LastName).ToListAsync());}
  public async Task<IActionResult> Details(int? id){if(id is null)return NotFound();var s=await db.Students.Include(x=>x.Department).Include(x=>x.Enrollments).AsNoTracking().FirstOrDefaultAsync(x=>x.Id==id);return s is null?NotFound():View(s);}
  public async Task<IActionResult> Create(){await LoadDepartments();return View(new Student());}
  [HttpPost,ValidateAntiForgeryToken] public async Task<IActionResult> Create(Student student){if(!ModelState.IsValid){await LoadDepartments(student.DepartmentId);return View(student);}db.Add(student);await db.SaveChangesAsync();return RedirectToAction(nameof(Index));}
