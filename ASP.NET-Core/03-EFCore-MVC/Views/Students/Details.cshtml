@@ -1,0 +1,5 @@
+@model Student
+@{ViewData["Title"]="Üliõpilase detailid";}
+<h1>@Model.FirstName @Model.LastName</h1><p>E-post: @Model.Email</p><p>Osakond: @Model.Department?.Name</p><p>Õpingute algus: @Model.EnrollmentDate.ToString("dd.MM.yyyy")</p>
+<h2>Registreerumised</h2><table class="table"><thead><tr><th>Kursus</th><th>Hinne</th></tr></thead><tbody>@foreach(var e in Model.Enrollments){<tr><td>@e.CourseName</td><td>@(e.Grade?.ToString()??"—")</td></tr>}</tbody></table>
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Muuda</a> <a asp-action="Index" class="btn btn-secondary">Tagasi</a>
