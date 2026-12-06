@@ -1,0 +1,3 @@
+@model Student
+@{ViewData["Title"]="Lisa üliõpilane";}
+<h1>Lisa üliõpilane</h1><form asp-action="Create">@await Html.PartialAsync("_Form",Model)<button class="btn btn-primary">Salvesta</button> <a asp-action="Index" class="btn btn-secondary">Tagasi</a></form>
