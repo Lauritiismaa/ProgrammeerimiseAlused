@@ -13,7 +13,7 @@ Kodutööd ja programmeerimisharjutused. Lahendused sisaldavad käivitamisjuhise
 | Git | [Git-harjutused](Git-harjutused/README.md) | Harud, tegelik ühendamiskonflikt ja lahendus, käsujuhend |
 | Tööleht 2: MVC | [Movies](Tooleht2/Movies/README.md) | Filmid, SQLite, CRUD, otsing, valideerimine |
 | Tööleht 2: Web API | [TodoApi](Tooleht2/TodoApi/README.md) | Kontrolleripõhine CRUD API, DTO ja Postmani kogu |
-| 05.12 Windows Forms | [Picture Viewer, Math Quiz ja Matching Game](05-12-WinForms/README.md) | Kolm C# Windows Forms harjutust |
+| 05.12 Windows Forms | [Picture Viewer, Math Quiz ja Matching Game](05-12-WinForms/README.md) | Kolm C# Windows Forms harjutust |\n| ASP.NET Core | [Kolm veebirakenduse harjutust](ASP.NET-Core/README.md) | MVC (.NET 11), Razor Pages (.NET 11), EF Core MVC (.NET 9) |
 
 ## Käivitamine
 
@@ -36,7 +36,7 @@ dotnet run --project Tooleht2/TodoApi --launch-profile http
 - API: http://localhost:5102/api/todoitems
 - Postmani importfail: Tooleht2/TodoApi/TodoApi.postman_collection.json
 
-Windows Forms harjutused asuvad kaustas 05-12-WinForms. Need on eraldi Windowsi projektid ja avatakse igaüks oma csproj-faili kaudu. Käivitamiseks on vaja Windowsi ja .NET 10 Windows Desktop tuge.
+Windows Forms harjutused asuvad kaustas 05-12-WinForms. Need on eraldi Windowsi projektid ja avatakse igaüks oma csproj-faili kaudu. Käivitamiseks on vaja Windowsi ja .NET 10 Windows Desktop tuge.\n\nASP.NET Core harjutused asuvad eraldi kaustas [ASP.NET-Core](ASP.NET-Core/README.md). Need projektid kasutavad juhendites märgitud eri .NET versioone (11, 11 ja 9), mistõttu neid ei lisata senisesse .NET 10 lahenduse faili. Käivita igaüks oma csproj-faili kaudu.
 
 ## Kontrollimine
 
