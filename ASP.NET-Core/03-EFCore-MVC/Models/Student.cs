@@ -6,7 +6,7 @@ public class Student{
  [Required,StringLength(60)] public string LastName{get;set;}="";
  [EmailAddress] public string? Email{get;set;}
  [DataType(DataType.Date)] public DateTime EnrollmentDate{get;set;}=DateTime.Today;
- [Display(Name="Osakond")] public int DepartmentId{get;set;}
+ [Range(1,int.MaxValue,ErrorMessage="Vali osakond.")] [Display(Name="Osakond")] public int DepartmentId{get;set;}
  public Department? Department{get;set;}
  public ICollection<Enrollment> Enrollments{get;set;}=new List<Enrollment>();
 }
