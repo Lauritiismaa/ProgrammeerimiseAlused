@@ -1,0 +1,6 @@
+@model Movie
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<div class="mb-3"><label asp-for="Title" class="form-label">Pealkiri</label><input asp-for="Title" class="form-control"><span asp-validation-for="Title" class="text-danger"></span></div>
+<div class="mb-3"><label asp-for="Genre" class="form-label">Žanr</label><input asp-for="Genre" class="form-control"><span asp-validation-for="Genre" class="text-danger"></span></div>
+<div class="mb-3"><label asp-for="ReleaseDate" class="form-label">Ilmumiskuupäev</label><input asp-for="ReleaseDate" type="date" class="form-control"></div>
+<div class="mb-3"><label asp-for="Price" class="form-label">Hind (€)</label><input asp-for="Price" class="form-control"><span asp-validation-for="Price" class="text-danger"></span></div>
