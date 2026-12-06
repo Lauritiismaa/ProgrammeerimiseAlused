@@ -1,0 +1,7 @@
+@page
+@model IndexModel
+@{ViewData["Title"]="Ülesanded";}
+<div class="d-flex justify-content-between mb-3"><h1>Ülesanded</h1><a asp-page="Create" class="btn btn-primary">Lisa ülesanne</a></div>
+<table class="table table-striped"><thead><tr><th>Ülesanne</th><th>Tähtaeg</th><th>Staatus</th><th></th></tr></thead><tbody>
+@foreach(var t in Model.Tasks){<tr><td><a asp-page="Details" asp-route-id="@t.Id">@t.Title</a></td><td>@t.DueDate?.ToString("dd.MM.yyyy")</td><td>@(t.IsCompleted?"Tehtud":"Pooleli")</td><td><a asp-page="Edit" asp-route-id="@t.Id">Muuda</a> | <a asp-page="Delete" asp-route-id="@t.Id">Kustuta</a></td></tr>}
+</tbody></table>
